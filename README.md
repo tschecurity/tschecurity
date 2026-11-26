@@ -6,7 +6,7 @@
 
   - 💻 **Other selected posts:**
 
-- 🔀  **Agentic Mesh PoC:** Built an event-driven multi-agent pipeline on Redis Streams with a modular summarizer plugin that tags every step with producer provenance and flags suspicious inputs into a human approval queue before they propagate downstream — [Read on LinkedIn] (https://lnkd.in/p/gWm67q4j).
+- 🔀 **Agentic Mesh PoC:** Built an event-driven multi-agent pipeline on Redis Streams with a modular summarizer plugin that tags every step with producer provenance and flags suspicious inputs into a human approval queue before they propagate downstream — [Read on LinkedIn](https://lnkd.in/p/gWm67q4j).
 
 - ⚖️ **Constraint Engineering Technical Trade Offs:**
 Breaks down how strict token ceilings and tight VRAM expose silent truncation when models stay verbose, trading off KV cache speed, sampling variance, and monolithic passes for deterministic decoding, allocator hygiene, and short multi-pass batches — [Read on LinkedIn](https://www.linkedin.com/posts/tenesae_llm-llmtesting-govconai-share-7487733622972682240-hgjM/?)
