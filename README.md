@@ -16,5 +16,5 @@ Here is a quick visual sketch for helping to determine cost vs. reasoning qualit
  <img width="380" alt="The AI Reasoning Cost Tradeoff" src="https://github.com/user-attachments/assets/320365b4-df3f-4581-a555-a074c48ed148" />
  
 
-  - ⚡ Fun fact: Per MITRE's CVE Program and NIST's National Vulnerability Database (NVD) over 100,000 CVEs have been published towards the end of 2026, infuenced by AI – so naturally I focus on finding number 100,001.
+  - ⚡ Fun fact: Per MITRE's CVE Program and NIST's National Vulnerability Database (NVD) over 100,000 CVEs have been published by late 2026, driven by AI – so naturally I focus on finding number 100,001.
 
